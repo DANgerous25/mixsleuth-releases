@@ -11,9 +11,9 @@ then exports to Mixcloud, CUE, CSV or a YouTube comment.
 
 ## Download
 
-**[⬇ Download MixSleuth for Mac](https://mixsleuth.com/dl/mixsleuth)** — free 1‑month trial.
+**[⬇ Download MixSleuth for Mac](https://mixsleuth.com/dl/mixsleuth)** — 7-day free trial, no card.
 
-- **Requirements:** macOS 11 (Big Sur) or later · Apple Silicon (M1 or later)
+- **Requirements:** macOS 13 (Ventura) or later · Apple Silicon (M1 or later)
 - Signed & notarized by Apple — opens with no security warnings.
 
 Pricing, FAQ and the free browser tools are at **[mixsleuth.com](https://mixsleuth.com)**.
